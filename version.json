@@ -1,7 +1,7 @@
 {
- "version": "0.86",
- "datei": "Starpixel-3D-0.86.pck",
- "groesse": 5106580,
- "sha256": "f86ccba383b6232c298cc4028ed6b8d33bf32c1ff57ead0ca82abc4adf726f62",
- "neu": "Forschungsstationen auf der Karte, Ereignisse nachlesen mit P, kein Ansaugen im Hangar"
+ "version": "0.89.1",
+ "datei": "Starpixel-3D-0.89.1.pck",
+ "groesse": 5929396,
+ "sha256": "25cf14fdae1f3ea1a61b06e75ce55776a2f31523905ad8817d620cbb3ec425c4",
+ "neu": "Titelbild und Vollbild, neue Angriffe auf die Basis, Schmuggel und Überfälle, den Piraten beitreten"
 }
