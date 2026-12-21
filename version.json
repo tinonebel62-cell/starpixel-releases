@@ -1,7 +1,7 @@
 {
- "version": "0.99.1",
- "datei": "Starpixel-3D-0.99.1.pck",
- "groesse": 7507704,
- "sha256": "8c74bd80d1ab3c10c53afa4c3e1fcb3812e99b3275ad8c07019d528aacf178c2",
- "neu": "Orbitalstation an Morgenrot: Ring fest am Lift, Geschütze auf dem Ring, neue Liftkabinen"
+ "version": "0.99.2",
+ "datei": "Starpixel-3D-0.99.2.pck",
+ "groesse": 7529432,
+ "sha256": "a9692b691e6310440b20aeff4d65d18a55c8a905c614fb1960a30bc1a98f3009",
+ "neu": "Pinke Route, Boss-Pfeil, Scanner-Extras, Gefangenentransport, Fixes"
 }
